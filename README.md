@@ -1,81 +1,60 @@
 # Sahil Ahmed Khan
 
-> Breaking things, fixing them, and building great things one commit at a time.
+I build systems you can replay and measure: production retrieval and serving, kernel-level observability, and distributed protocols that fail on a seed — not a flake.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-00d8ff?style=flat-square&logo=react&logoColor=white)](https://sahilportfolio-three.vercel.app/)
-[![Email](https://img.shields.io/badge/Email-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sahilahmedpbuh@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/sahilahmed21)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077b5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sahilahmedkhan/)
-[![Twitter](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/sahilkahmed)
-[![Resume](https://img.shields.io/badge/Resume-4285F4?style=flat-square&logo=google-drive&logoColor=white)](https://drive.google.com/drive/u/0/folders/1msfJga41RHrdgIxwTu_HM-aMoFvb-clX)
+[Portfolio](https://sahilahmed.site)
+&nbsp;·&nbsp;
+[LinkedIn](https://www.linkedin.com/in/sahilahmedkhan)
+&nbsp;·&nbsp;
+[X](https://x.com/sahilkahmed)
+&nbsp;·&nbsp;
+[Resume](https://drive.google.com/drive/u/0/folders/1msfJga41RHrdgIxwTu_HM-aMoFvb-clX)
+&nbsp;·&nbsp;
+[Email](mailto:sahilahmedpbuh@gmail.com)
 
-Innovative Software Developer specializing in AI integration and full-stack development. Still learning, still evolving—basically an open-source human in beta.
-
-## ⚡ Tech Stack
-
-<div align="center">
-
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white)
-
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![AI/LLMs](https://img.shields.io/badge/AI%2FLLMs-00C7B7?style=for-the-badge&logo=openai&logoColor=white)
-
-</div>
-
-## 💼 Experience
-
-**AI Intern** @ [Fulcrum Digital Inc](https://fulcrumdigital.com/) | *Feb 2025 - Present*
-- Researching LLM alternatives and open-source AI models
-- Analyzing model strengths and evaluating performance
-
-**Software Developer Intern** @ [Fugumobile Limited](https://www.fugumobile.com/) | *Oct 2024 - Dec 2024*
-- Integrated Gemini & Perplexity AI for conversational interfaces
-- Developed with React.js, Firebase, and Tailwind CSS
-
-## 🚀 Projects
-
-### [Portfolio Website](https://sahilportfolio-three.vercel.app/) | [<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" height="15">](https://github.com/sahilahmed21/portfolio-website)
-Interactive 3D portfolio with immersive experience
-`React` `Three.js` `React Three Fiber/Drei` `Tailwind CSS`
-
-### [LeetNotes](https://leetnotes.netlify.app) | [<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" height="15">](https://github.com/sahilahmed21/LeetNotes)
-AI LeetCode companion generating structured notes with Gemini API
-`React` `TypeScript` `Node.js` `Supabase` `Python` `Gemini API`
-
-### [Mentora](https://mentora-kappa.vercel.app/home) | [<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" height="15">](https://github.com/sahilahmed21/Mentora)
-Study assistant with AI planning, resource curation, and PDF chat
-`Next.js` `TypeScript` `MongoDB` `HuggingFace` `Tavily API` `Groq API`
-
-### [FinIntel](https://fin-intel.vercel.app/sign-in) | [<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" height="15">](https://github.com/sahilahmed21/FinIntel)
-Financial platform with Plaid API for bank linking and insights
-`Next.js` `TypeScript` `Appwrite` `Plaid` `Dwolla` `ShadCN`
-
-### [MapFolks](https://map-folks.vercel.app/) | [<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" height="15">](https://github.com/sahilahmed21/MapFolks)
-Profile directory with Google Maps integration
-`Next.js` `TypeScript` `Google Maps API` `ShadCN`
-
-### [FoodBuddy](https://food-buddy-sand.vercel.app/) | [<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" height="15">](https://github.com/sahilahmed21/FoodBuddy)
-Restaurant reviews, discovery, and food delivery app
-`React` `TypeScript` `Supabase` `PostgreSQL` `Google OAuth`
-
-## 📊 GitHub Stats
-
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sahilahmed21&layout=compact&theme=tokyonight&hide_border=true)
+Rust, Python, TypeScript · Raft, eBPF, vLLM, Qdrant, LangGraph · PostgreSQL, Redis, RabbitMQ, Kubernetes
 
 ---
 
-> "Fluent in code, slightly rusty in small talk—send help (or caffeine). Open to work, freelance, or epic collabs. Let's build something legendary. ⚡"
+## Experience
+
+**Junior AI Scientist**, [Fulcrum Digital](https://fulcrumdigital.com/)  
+Jan 2026 – Present · Pune, MH (Remote)
+
+Production AI infrastructure on Nexus and Insights:
+
+- Hybrid dense + BM25 retrieval with server-side Qdrant RRF, LLM query expansion, and two-stage cross-encoder rerank — **>85% Recall@10** on the production evaluation set.
+- Replaced O(N²) usage-dashboard recompute with Debezium → RabbitMQ → per-event deltas — **>5×** query-latency improvement.
+- LangGraph orchestration with tool-calling, citation-bound answers, validation, and retries — **>99%** end-to-end workflow success.
+- Achira, an internal assistant with persistent memory, multi-model routing, and async document generation across 5 formats — **>97%** job completion in production.
+- Qdrant ingestion with entity-aware hierarchical chunking and idempotent point IDs so re-index does not duplicate records.
+
+**Artificial Intelligence Intern**, Fulcrum Digital  
+Feb 2025 – Dec 2025
+
+- Multi-agent LangGraph / CrewAI workflows for claims-anomaly detection; latency and quality eval across Hugging Face and hosted endpoints.
+- Insurance and finance prototypes, including a QAOA-vs-classical portfolio optimizer, plus GPT-4.1 PDF extraction (OCR + vision + text) into structured output.
+
+**Full-Stack Engineer Intern**, [Fugumobile](https://www.fugumobile.com/)  
+Oct 2024 – Dec 2024
+
+- Gemini + Perplexity conversational itineraries on live Thomas Cook data (React, Firebase, Tailwind).
+
+---
+
+## Selected work
+
+**[Chronos](https://github.com/sahilahmed21/Chronos)** — deterministic simulation-tested Raft KV store (Rust)  
+The protocol is a synchronous `step` function: no clocks, sockets, or filesystem in the core. A seeded simulator owns time, network, disk, and entropy; the same `step` runs against a production-style WAL. Swarm fuzz, SHA-256 trace digests, schedule minify, five Raft safety checkers plus linearizability. **1000-seed** batch clean in GitHub Actions.
+
+**[Atlas](https://github.com/sahilahmed21/Atlas)** — multi-tenant LLM serving gateway (Python, FastAPI, vLLM)  
+OpenAI-compatible API with tenant auth/quotas and round-robin, least-load, and prefix-aware routing. Replacing naive Hugging Face serving with vLLM gave a **5.5× p50** latency improvement on RTX 3050 / T4. Prefix-aware sticky routing **regressed TTFT** (2× in simulation, ~1.17× on dual live vLLM); mitigated with a load-gate.
+
+**[eBPF observability agent](https://github.com/sahilahmed21/eBPF-Observability-Agent)** — zero-instrumentation tracing (Rust, Aya)  
+Reconstructs HTTP/1.1, HTTP/2, and gRPC latency plus a live service map from syscalls and OpenSSL uprobes — no application changes. Kubernetes DaemonSet on k3s, OTLP export, sticky sampling. Full-fidelity tracing cost **~87% of a core** versus a **<2%** target; that measurement is why adaptive sampling and load-shed exist.
+
+---
+
+## Education
+
+B.Tech, Information Technology — Madhav Institute of Technology & Science, Gwalior · 2022–2026
