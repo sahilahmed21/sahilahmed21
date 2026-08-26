@@ -8,7 +8,7 @@ I build systems you can replay and measure: production retrieval and serving, ke
 &nbsp;·&nbsp;
 [X](https://x.com/sahilkahmed)
 &nbsp;·&nbsp;
-[Resume](https://drive.google.com/drive/u/0/folders/1msfJga41RHrdgIxwTu_HM-aMoFvb-clX)
+[Resume](https://drive.google.com/file/d/1w9L4SdYKe0YbC_hroxO3voRYQLr47pgc/view?usp=sharing)
 &nbsp;·&nbsp;
 [Email](mailto:sahilahmedpbuh@gmail.com)
 
