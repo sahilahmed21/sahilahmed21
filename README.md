@@ -2,6 +2,8 @@
 
 I build systems you can replay and measure: production retrieval and serving, kernel-level observability, and distributed protocols that fail on a seed — not a flake.
 
+[GitHub (work)](https://github.com/FD01741)
+&nbsp;·&nbsp;
 [Portfolio](https://sahilahmed.site)
 &nbsp;·&nbsp;
 [LinkedIn](https://www.linkedin.com/in/sahilahmedkhan)
@@ -19,7 +21,7 @@ Rust, Python, TypeScript · Raft, eBPF, vLLM, Qdrant, LangGraph · PostgreSQL, R
 ## Experience
 
 **Junior AI Scientist**, [Fulcrum Digital](https://fulcrumdigital.com/)  
-Jan 2026 – Present · Pune, MH (Remote)
+Jan 2026 – Present · Pune, MH (Remote) · [Commit history](https://github.com/FD01741)
 
 Production AI infrastructure on Nexus and Insights:
 
