@@ -20,7 +20,7 @@ Rust, Python, TypeScript · Raft, eBPF, vLLM, Qdrant, LangGraph · PostgreSQL, R
 
 ## Experience
 
-**Junior AI Scientist**, [Fulcrum Digital](https://fulcrumdigital.com/)  
+**AI Scientist**, [Fulcrum Digital](https://fulcrumdigital.com/)  
 Jan 2026 – Present · Pune, MH (Remote) · [Commit history](https://github.com/FD01741)
 
 Production AI infrastructure on Nexus and Insights:
