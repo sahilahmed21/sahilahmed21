@@ -1,62 +1,55 @@
-# Sahil Ahmed Khan
+<a href="https://www.sahilahmed.site"><img src="assets/banner.gif" width="100%" alt="A dim pixel-art room: a fighting game on an old TV, laptops on the desk, a glowing heater, and two cats at the window watching the snow"></a>
+<p align="right"><sub>Pixel art by <a href="https://1041uuu.tumblr.com/post/163321662673">1041uuu (Toyoi Yuuta)</a></sub></p>
 
-I build systems you can replay and measure: production retrieval and serving, kernel-level observability, and distributed protocols that fail on a seed — not a flake.
+# hey, i’m sahil.
 
-[GitHub (work)](https://github.com/FD01741)
-&nbsp;·&nbsp;
-[Portfolio](https://sahilahmed.site)
-&nbsp;·&nbsp;
-[LinkedIn](https://www.linkedin.com/in/sahilahmedkhan)
-&nbsp;·&nbsp;
-[X](https://x.com/sahilkahmed)
-&nbsp;·&nbsp;
-[Resume](https://drive.google.com/file/d/1w9L4SdYKe0YbC_hroxO3voRYQLr47pgc/view?usp=sharing)
-&nbsp;·&nbsp;
-[Email](mailto:sahilahmedpbuh@gmail.com)
+I build retrieval and agent systems at [Fulcrum Digital](https://fulcrumdigital.com/), and the harnesses that show where they go wrong. After hours, I build things that can replay their own failures.
 
-Rust, Python, TypeScript · Raft, eBPF, vLLM, Qdrant, LangGraph · PostgreSQL, Redis, RabbitMQ, Kubernetes
+**[portfolio](https://www.sahilahmed.site)** &nbsp;·&nbsp; [github (work)](https://github.com/FD01741) &nbsp;·&nbsp; [résumé](https://drive.google.com/file/d/1w9L4SdYKe0YbC_hroxO3voRYQLr47pgc/view?usp=sharing) &nbsp;·&nbsp; [linkedin](https://www.linkedin.com/in/sahilahmedkhan) &nbsp;·&nbsp; [x](https://x.com/sahilkahmed) &nbsp;·&nbsp; [email](mailto:sahilahmedpbuh@gmail.com)
 
----
+### <img src="assets/projects.png" width="36" align="absmiddle" alt=""> Check my work
 
-## Experience
+**[Chronos](https://github.com/sahilahmed21/Chronos)** · Rust  
+A Raft key-value store tested in a simulator that controls time, network and disk, so every failure replays from its seed. Plant a stale-read bug and watch the checker catch it:
 
-**AI Scientist**, [Fulcrum Digital](https://fulcrumdigital.com/)  
-Jan 2026 – Present · Pune, MH (Remote) · [Commit history](https://github.com/FD01741)
+```sh
+cargo run -p chronos-sim --release --features mutants -- --mutant get-from-memory --seeds 1 --start 148
+# detected=1 first_seed=148 checks=Linearizability
+```
 
-Production AI infrastructure on Nexus and Insights:
+**[Atlas](https://github.com/sahilahmed21/Atlas)** · Python  
+An LLM gateway that records an agent’s run, then replays it byte for byte without calling the model. The demo does that for 96 scripted runs, with no API key and no GPU:
 
-- Hybrid dense + BM25 retrieval with server-side Qdrant RRF, LLM query expansion, and two-stage cross-encoder rerank — **>85% Recall@10** on the production evaluation set.
-- Replaced O(N²) usage-dashboard recompute with Debezium → RabbitMQ → per-event deltas — **>5×** query-latency improvement.
-- LangGraph orchestration with tool-calling, citation-bound answers, validation, and retries — **>99%** end-to-end workflow success.
-- Achira, an internal assistant with persistent memory, multi-model routing, and async document generation across 5 formats — **>97%** job completion in production.
-- Qdrant ingestion with entity-aware hierarchical chunking and idempotent point IDs so re-index does not duplicate records.
+```sh
+pip install -r requirements-gateway.txt
+python evals/demo.py
+# "replay_identical": true, "model_calls_during_replay": 0
+```
 
-**Artificial Intelligence Intern**, Fulcrum Digital  
-Feb 2025 – Dec 2025
+**[eBPF observability agent](https://github.com/sahilahmed21/eBPF-Observability-Agent)** · Rust  
+Times HTTP, gRPC and streamed LLM calls from the Linux kernel, with no change to the app. It read a 50 ms endpoint as 50.7 ms on WSL2 and k3s. My first overhead figure didn’t reproduce, so I [retracted it and published the new one](https://github.com/sahilahmed21/eBPF-Observability-Agent/blob/main/docs/overhead.md).
 
-- Multi-agent LangGraph / CrewAI workflows for claims-anomaly detection; latency and quality eval across Hugging Face and hosted endpoints.
-- Insurance and finance prototypes, including a QAOA-vs-classical portfolio optimizer, plus GPT-4.1 PDF extraction (OCR + vision + text) into structured output.
+**[HopGraph](https://github.com/sahilahmed21/hopgraph)** · Python  
+Reviews dependency upgrades and cites the evidence for each finding. On a [real ESLint 9 to 10 pull request](https://github.com/tgmarinho/t3-stack-turbo/pull/815), it traced the broken lint to an import nobody had declared. [Try it in the browser.](https://sahilahmed21.github.io/hopgraph/)
 
-**Full-Stack Engineer Intern**, [Fugumobile](https://www.fugumobile.com/)  
-Oct 2024 – Dec 2024
+### <img src="assets/oss.png" width="36" align="absmiddle" alt=""> Merged upstream
 
-- Gemini + Perplexity conversational itineraries on live Thomas Cook data (React, Firebase, Tailwind).
+In [SelfGraph](https://github.com/hydra-db/selfgraph), which builds versioned knowledge graphs for AI agents:
 
----
+- A citation check accepted `2021-03-05` when the source said `2021-05-03`. [Dates now have to match in order.](https://github.com/hydra-db/selfgraph/pull/1533)
+- A delete cut off halfway could lose an item’s history for good. [The history is now written first.](https://github.com/hydra-db/selfgraph/pull/1589)
+- The embedding cache held 282 MiB for a 6,000-entity graph. [It now stops at 64 MiB.](https://github.com/hydra-db/selfgraph/pull/1473)
 
-## Selected work
+[![Live count of my merged pull requests in other people’s repositories](https://img.shields.io/github/issues-search?query=author%3Asahilahmed21%20is%3Apr%20is%3Amerged%20-user%3Asahilahmed21&label=merged%20pull%20requests&style=flat-square&labelColor=091420&color=66ed74)](https://github.com/search?q=author%3Asahilahmed21+is%3Apr+is%3Amerged+-user%3Asahilahmed21&type=pullrequests)
 
-**[Chronos](https://github.com/sahilahmed21/Chronos)** — deterministic simulation-tested Raft KV store (Rust)  
-The protocol is a synchronous `step` function: no clocks, sockets, or filesystem in the core. A seeded simulator owns time, network, disk, and entropy; the same `step` runs against a production-style WAL. Swarm fuzz, SHA-256 trace digests, schedule minify, five Raft safety checkers plus linearizability. **1000-seed** batch clean in GitHub Actions.
+### <img src="assets/work.png" width="36" align="absmiddle" alt=""> Day job
 
-**[Atlas](https://github.com/sahilahmed21/Atlas)** — multi-tenant LLM serving gateway (Python, FastAPI, vLLM)  
-OpenAI-compatible API with tenant auth/quotas and round-robin, least-load, and prefix-aware routing. Replacing naive Hugging Face serving with vLLM gave a **5.5× p50** latency improvement on RTX 3050 / T4. Prefix-aware sticky routing **regressed TTFT** (2× in simulation, ~1.17× on dual live vLLM); mitigated with a load-gate.
+Full time at Fulcrum Digital since January 2026, after interning there in 2025. The code is private, but the commits show up on [my work account](https://github.com/FD01741).
 
-**[eBPF observability agent](https://github.com/sahilahmed21/eBPF-Observability-Agent)** — zero-instrumentation tracing (Rust, Aya)  
-Reconstructs HTTP/1.1, HTTP/2, and gRPC latency plus a live service map from syscalls and OpenSSL uprobes — no application changes. Kubernetes DaemonSet on k3s, OTLP export, sticky sampling. Full-fidelity tracing cost **~87% of a core** versus a **<2%** target; that measurement is why adaptive sampling and load-shed exist.
+- **Document agent.** Hybrid search and a tool-using agent whose answers have to pass citation checks.
+- **Evaluation harness.** Replays a failed answer to find the step that lost it: retrieval, evidence selection or the citation check.
+- **Chat assistant.** Streaming, shared projects and scoped memory. It writes documents in a locked-down Kubernetes pod per job.
+- **Usage analytics.** The consumer side of a Postgres change stream: deduplicated by log position, with backpressure and a dead-letter queue.
+- **Shared context, in development.** A graph of requirements, code and decisions, so an agent can see what a change affects.
 
----
-
-## Education
-
-B.Tech, Information Technology — Madhav Institute of Technology & Science, Gwalior · 2022–2026
+Python, LangGraph, Qdrant, FastAPI, PostgreSQL, RabbitMQ, Kubernetes.
