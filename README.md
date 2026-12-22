@@ -1,5 +1,4 @@
 <a href="https://www.sahilahmed.site"><img src="assets/banner.gif" width="100%" alt="A dim pixel-art room: a fighting game on an old TV, laptops on the desk, a glowing heater, and two cats at the window watching the snow"></a>
-<p align="right"><sub>Pixel art by <a href="https://1041uuu.tumblr.com/post/163321662673">1041uuu (Toyoi Yuuta)</a></sub></p>
 
 # hey, i’m sahil.
 
