@@ -12,8 +12,8 @@ I build retrieval and agent systems at [Fulcrum Digital](https://fulcrumdigital.
 A Raft key-value store tested in a simulator that controls time, network and disk, so every failure replays from its seed. Plant a stale-read bug and watch the checker catch it:
 
 ```sh
-cargo run -p chronos-sim --release --features mutants -- --mutant get-from-memory --seeds 1 --start 148
-# detected=1 first_seed=148 checks=Linearizability
+cargo run -p chronos-sim --release --features mutants -- --mutant get-from-memory --seeds 1 --start 136
+# detected=1 first_seed=136 checks=Linearizability
 ```
 
 **[Atlas](https://github.com/sahilahmed21/Atlas)** · Python  
@@ -30,6 +30,15 @@ Times HTTP, gRPC and streamed LLM calls from the Linux kernel, with no change to
 
 **[HopGraph](https://github.com/sahilahmed21/hopgraph)** · Python  
 Reviews dependency upgrades and cites the evidence for each finding. On a [real ESLint 9 to 10 pull request](https://github.com/tgmarinho/t3-stack-turbo/pull/815), it traced the broken lint to an import nobody had declared. [Try it in the browser.](https://sahilahmed21.github.io/hopgraph/)
+
+### Newer
+
+- **[Identity Checker](https://github.com/sahilahmed21/identity-checker)** reproduces seven known vLLM bugs where cached state belongs to the wrong history. It found no new one.
+- **[Theseus](https://github.com/sahilahmed21/theseus)** is a CPU training runtime. 1,000 runs with random `kill -9` ended on the same bytes as an uninterrupted run.
+- **[Research Radar](https://github.com/sahilahmed21/mchrag)** is a local arXiv reader. I implemented the MCHRAG paper in it, and with everything else equal its answers were no better than exact search.
+- **[DARWIN](https://github.com/sahilahmed21/darwin)** tests four pre-training checks for reward hacking on eight real grader bugs. None passed the planned test.
+- **[DataFusion memory limits](https://github.com/sahilahmed21/datafusion-memory-limits)** measures what a query memory limit covers. A large hash join still fails on main.
+- **[Hibernia](https://github.com/sahilahmed21/hibernia)** is a memory manager I did not build: between tool calls the median sandbox held 0 MiB of private memory.
 
 ### <img src="assets/oss.png" width="36" align="absmiddle" alt=""> Merged upstream
 
